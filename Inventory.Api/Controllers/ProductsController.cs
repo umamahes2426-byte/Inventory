@@ -7,6 +7,7 @@ namespace Inventory.Api.Controllers;
 [Route("api/[controller]")]
 public class ProductsController : ControllerBase
 {
+    // Returns the available inventory products.
     [HttpGet]
     public IEnumerable<Product> Get()
     {
